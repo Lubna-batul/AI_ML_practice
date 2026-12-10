@@ -1,0 +1,8 @@
+Movie_Recommendation_system/data/*.csv
+Movie_Recommendation_system/data/**/*.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.env

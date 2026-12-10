@@ -1,0 +1,19 @@
+@"
+# Dataset files
+Movie_Recommendation_system/data/*.csv
+Movie_Recommendation_system/data/**/*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+"@ | Set-Content .gitignore
